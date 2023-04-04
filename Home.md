@@ -12,9 +12,10 @@ The purpose of this wiki is to document the steps i have undertaken to develop t
 
 # Table of Contents 
 
-- [Data Storage](https://github.com/ConorCoker/hangman-conor-coker/wiki/Deciding-how-to-store-our-data.)
-- [Creating and testing PlayerAPI Class](https://github.com/ConorCoker/hangman-conor-coker/wiki/Creating-PlayerAPI-to-hold-our-player-data.)
+- [Data Storage](https://github.com/ConorCoker/hangman-conor-coker/wiki/Data-Storage)
+- [Creating and testing PlayerAPI Class](https://github.com/ConorCoker/hangman-conor-coker/wiki/Creating-and-testing-PlayerAPI-Class)
 - [WordAPI Class](https://github.com/ConorCoker/hangman-conor-coker/wiki/WordAPI-and-Dokka-integration.)
-- [Testing WordAPI and creating Game class](https://github.com/ConorCoker/hangman-conor-coker/wiki/Development-Journey-of-our-hangman-game.-%234)
-- [Game class](https://github.com/ConorCoker/hangman-conor-coker/wiki/Development-Journey-of-our-hangman-game.-%235)
+- [Testing WordAPI and creating Game class](https://github.com/ConorCoker/hangman-conor-coker/wiki/Testing-WordAPI-and-creating-Game-class)
+- [Game class](https://github.com/ConorCoker/hangman-conor-coker/wiki/Game-class)
+- [Bug Fixing Game](https://github.com/ConorCoker/hangman-conor-coker/wiki/Bug-Fixing-Game)
 
