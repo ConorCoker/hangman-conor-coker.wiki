@@ -10,4 +10,4 @@ Currently the plan is to have `PlayerAPI` hold a number of players and manage th
 
 ![PlayerAPITest so far](https://res.cloudinary.com/dapwn0cxa/image/upload/v1680270262/Screenshot_2023-03-31_144404_wj8ttm.png)
 
-Next i plan to make a start on the `Main class` that handles user input/output, the reason I wish to start this class now is to get a better feel for the application and what other classes methods I need to implement!
+Next i plan to make a start on the `Main class` and its menu, the reason I wish to start the menu now is to get a better feel for what the application should do and what other classes/methods I need to implement!
