@@ -13,7 +13,7 @@ The purpose of this wiki is to document the steps i have undertaken to develop t
 # Table of Contents 
 
 - [Data Storage](https://github.com/ConorCoker/hangman-conor-coker/wiki/Deciding-how-to-store-our-data.)
-- [WordAPI Class](https://github.com/ConorCoker/hangman-conor-coker/wiki/WordAPI-Class)
 - [PlayerAPI Class](https://github.com/ConorCoker/hangman-conor-coker/wiki/PlayerAPI-Class)
+- [WordAPI Class](https://github.com/ConorCoker/hangman-conor-coker/wiki/WordAPI-Class)
 - [Design Choices](https://github.com/ConorCoker/hangman-conor-coker/wiki/Design-Choices)
 
