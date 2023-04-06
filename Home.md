@@ -18,4 +18,5 @@ The purpose of this wiki is to document the steps i have undertaken to develop t
 - [Testing WordAPI and creating Game class](https://github.com/ConorCoker/hangman-conor-coker/wiki/Testing-WordAPI-and-creating-Game-class)
 - [Game class](https://github.com/ConorCoker/hangman-conor-coker/wiki/Game-class)
 - [Bug Fixing Game](https://github.com/ConorCoker/hangman-conor-coker/wiki/Bug-Fixing-Game)
+- [Testing Game and using Jacoco](https://github.com/ConorCoker/hangman-conor-coker/wiki/Testing-Game-and-using-Jacoco)
 
