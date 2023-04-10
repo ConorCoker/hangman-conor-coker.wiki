@@ -20,4 +20,5 @@ The purpose of this wiki is to document the steps i have undertaken to develop t
 - [Bug Fixing Game](https://github.com/ConorCoker/hangman-conor-coker/wiki/Bug-Fixing-Game)
 - [Testing Game and using Jacoco](https://github.com/ConorCoker/hangman-conor-coker/wiki/Testing-Game-and-using-Jacoco)
 - [Listing Players and Words and testing these features and checking Jacoco code coverage](https://github.com/ConorCoker/hangman-conor-coker/wiki/Listing-Players-Words-and-testing-these-new-additions)
+- [Linting with Klint](https://github.com/ConorCoker/hangman-conor-coker/wiki/Linting-with-Klint)
 
