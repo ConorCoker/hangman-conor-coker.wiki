@@ -30,3 +30,7 @@ We can now see that our coverage for Models and Controllers (which is what we ar
 
 <img src="https://res.cloudinary.com/dapwn0cxa/image/upload/v1681138093/coverage_k3imk8.png" alt="code coverage screenshot" width="500"/>
 
+# What's Next?
+
+As we are nearing the end of this project, next I will add ktlint to my project. This will check the project for programmatic and stylistic issues thus making my project of a more professional standard. 
+
