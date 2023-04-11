@@ -21,4 +21,5 @@ The purpose of this wiki is to document the steps i have undertaken to develop t
 - [Testing Game and using Jacoco](https://github.com/ConorCoker/hangman-conor-coker/wiki/Testing-Game-and-using-Jacoco)
 - [Listing Players and Words and testing these features and checking Jacoco code coverage](https://github.com/ConorCoker/hangman-conor-coker/wiki/Listing-Players-Words-and-testing-these-new-additions)
 - [Linting with Klint](https://github.com/ConorCoker/hangman-conor-coker/wiki/Linting-with-Klint)
+- [Displaying hints and definitions + "fat" Jar files ](https://github.com/ConorCoker/hangman-conor-coker/wiki/Allowing-users-to-view-hints-and-definitions--mid-game---gradle-%22fat%22-Jar-file)
 
